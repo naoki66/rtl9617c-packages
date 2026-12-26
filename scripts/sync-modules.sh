@@ -24,6 +24,7 @@ for arg in "$@"; do
 done
 
 git submodule update --init --remote
+git submodule --quiet foreach 'git -C "$toplevel" add -- "$sm_path"'
 git submodule --quiet foreach 'printf "synced %s -> %s (%s)\n" "$displaypath" "$(git symbolic-ref --short HEAD 2>/dev/null || echo detached)" "$(git rev-parse --short HEAD)"'
 
 if [ "$COMMIT" -eq 1 ] && ! git diff --cached --quiet; then

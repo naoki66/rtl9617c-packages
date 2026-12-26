@@ -145,7 +145,7 @@ All modules are maintained as Git submodules and synced to the latest commit of 
 | Submodule | Standalone Repository | Key Selling Points | License |
 | :--- | :--- | :--- | :---: |
 | `openwrt-fttr` | [LazuliKao/openwrt-fttr](https://github.com/LazuliKao/openwrt-fttr) (`main`) | Pure-Rust FTTR OLT controller (`fttrd`/`fttrctl`) + fail-closed `kmod-tyfza1-cane-fpga` (`/dev/fpga_mdio`, zero `/dev/mem`, zero `pon0` hijacking); auto-selects `tianyi-tyfza1` on RTL9617C (FPGA & UMM1001M ASIC) | Apache-2.0 / GPL-2.0 |
-| `luci-app-fttr` | [crysister/luci-app-rtl9617c-fttr](https://github.com/crysister/luci-app-rtl9617c-fttr/blob/package/README_EN.md) (`package`) | Zero-Node v3.4 5-pillar FTTR control center: 16-slot optical power budget matrix, quad BOSA precision gauges, native SVG topology studio, TR-069/OpenWrt OMCI sync & master subsystem switch | Apache-2.0 |
+| `luci-app-fttr` | [crysister/luci-app-rtl9617c-fttr](https://github.com/crysister/luci-app-rtl9617c-fttr/blob/main/README_EN.md) (`main`) | Zero-Node v3.4 5-pillar FTTR control center: 16-slot optical power budget matrix, quad BOSA precision gauges, native SVG topology studio, TR-069/OpenWrt OMCI sync & master subsystem switch | Apache-2.0 |
 
 ### 📺 IPTV v2 Fusion Control Center & 0-CPU PE Hardware M2U
 | Submodule | Standalone Repository | Key Selling Points | License |
