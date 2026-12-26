@@ -120,7 +120,7 @@ flowchart TB
 
 ## 📦 Module Catalog & Highlights
 
-All modules are maintained as Git submodules and synced to the latest commit of their tracked branch by `scripts/sync-modules.sh` and an hourly scheduled workflow (never pinned to an old commit manually):
+All modules are maintained as Git submodules; except `openwrt-fttr` (linked directly to upstream), the other 11 are forked under `naoki66` with an `upstream` remote. Each fork merges upstream `main` hourly, local changes go to your own fork, and `scripts/sync-modules.sh` plus an hourly workflow advance the parent gitlinks (never pinned to an old commit manually):
 
 ### 📡 Optical Access & System Control
 | Submodule | Standalone Repository | Key Selling Points | License |

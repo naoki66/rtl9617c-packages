@@ -120,7 +120,7 @@ flowchart TB
 
 ## 📦 模块全家桶与核心卖点
 
-所有功能模块均以独立 Git Submodule 维护，由 `scripts/sync-modules.sh` 与每小时定时任务自动跟踪各子仓库分支的最新提交（不人工固定在旧 commit）；点击子仓库链接可查看各模块详细文档、架构图与实机截图：
+所有功能模块均以独立 Git Submodule 维护：除 `openwrt-fttr` 直连上游外，其余 11 个已 fork 至 `naoki66` 名下并配置 `upstream` 远端；各 fork 每小时自动合入上游 `main`，本地修改提交到自己的 fork，父仓库由 `scripts/sync-modules.sh` 与每小时定时任务跟踪最新（不人工固定在旧 commit）。点击子仓库链接可查看各模块详细文档、架构图与实机截图：
 
 ### 📡 光接入与系统控制
 | 模块目录 | 独立子仓库 | 核心卖点与说明 | 协议 |
