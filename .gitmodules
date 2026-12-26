@@ -8,7 +8,7 @@
 	branch = main
 [submodule "rtl9617c-pon-control"]
 	path = rtl9617c-pon-control
-	url = https://github.com/crysister/rtl9617c-pon-control.git
+	url = https://github.com/naoki66/rtl9617c-pon-control.git
 	branch = main
 [submodule "rtl9617c-pe-offload"]
 	path = rtl9617c-pe-offload
