@@ -120,7 +120,7 @@ flowchart TB
 
 ## 📦 Module Catalog & Highlights
 
-All modules are maintained in dedicated standalone repositories linked here as Git submodules:
+All modules are maintained in dedicated standalone repositories and synced to the latest commit of each tracked branch by `scripts/sync-modules.sh` using `scripts/modules.list` (no pinned commit):
 
 ### 📡 Optical Access & System Control
 | Submodule | Standalone Repository | Key Selling Points | License |
@@ -201,7 +201,15 @@ Both main trees already include this line in `feeds.conf.default`:
 src-git rtl9617c https://github.com/crysister/rtl9617c-packages.git
 ```
 
-### 3. Update & Install Feeds (Automatically Initializes All Submodules)
+### 3. Sync Modules & Update Feeds
+
+First sync every module to the latest commit of its tracked branch (no pinned commit):
+
+```sh
+./scripts/sync-modules.sh
+```
+
+Then update and install feeds:
 
 ```sh
 ./scripts/feeds update -a

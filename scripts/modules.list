@@ -1,0 +1,13 @@
+# path|url|branch — synced to branch HEAD by scripts/sync-modules.sh (no pinned commit)
+luci-app-rtl9617c-pon|https://github.com/crysister/luci-app-rtl9617c-pon.git|main
+luci-app-rtl9617c-qos|https://github.com/crysister/luci-app-rtl9617c-qos.git|main
+rtl9617c-pon-control|https://github.com/naoki66/rtl9617c-pon-control.git|main
+rtl9617c-pe-offload|https://github.com/crysister/rtl9617c-pe-offload.git|main
+luci-app-rtl9617c-pe|https://github.com/crysister/luci-app-rtl9617c-pe.git|main
+luci-app-rtl9617c-qos-v2|https://github.com/crysister/luci-app-rtl9617c-qos-v2.git|main
+rtl9617c-wfo|https://github.com/crysister/rtl9617c-wfo.git|main
+openwrt-fttr|https://github.com/crysister/openwrt-fttr.git|main
+luci-app-fttr|https://github.com/crysister/luci-app-rtl9617c-fttr.git|package
+rtl9617c-fxs|https://github.com/crysister/rtl9617c-fxs.git|main
+luci-app-rtl9617c-iptv-v2|https://github.com/crysister/luci-app-rtl9617c-iptv-v2.git|main
+luci-app-rtl9617c-multiwan|https://github.com/crysister/luci-app-rtl9617c-multiwan.git|main

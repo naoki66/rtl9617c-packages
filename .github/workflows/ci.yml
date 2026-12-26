@@ -15,8 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
-          submodules: recursive
           persist-credentials: false
+
+      - name: Sync modules to latest tracked branches
+        run: ./scripts/sync-modules.sh
 
       - name: Install host CI tools (cmake, libjson-c-dev, gettext)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq cmake libjson-c-dev gettext

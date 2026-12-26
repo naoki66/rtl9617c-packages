@@ -500,7 +500,14 @@ if [ -e "$ROOT/rtl9617c-pe-offload/firmware/pe-offload.bin" ]; then
 	exit 1
 fi
 bad_bins_root=$(git -C "$ROOT" ls-files "*.ko" "*.o" "*.apk" "*.ipk" "*.bin" "*.elf" "*.so" "*.a" "*.lmo" "*.out")
-bad_bins_sub=$(git -C "$ROOT" submodule --quiet foreach 'git ls-files "*.ko" "*.o" "*.apk" "*.ipk" "*.bin" "*.elf" "*.so" "*.a" "*.lmo" "*.out"')
+bad_bins_sub=""
+while IFS='|' read -r path url branch; do
+	[ -n "$path" ] || continue
+	case "$path" in \#*) continue ;; esac
+	if [ -d "$ROOT/$path/.git" ]; then
+		bad_bins_sub+="$(git -C "$ROOT/$path" ls-files "*.ko" "*.o" "*.apk" "*.ipk" "*.bin" "*.elf" "*.so" "*.a" "*.lmo" "*.out")"$'\n'
+	fi
+done < "$ROOT/scripts/modules.list"
 if [ -n "$bad_bins_root" ] || [ -n "$bad_bins_sub" ]; then
 	echo "FAIL: tracked build artifacts found:" >&2
 	[ -n "$bad_bins_root" ] && echo "$bad_bins_root" >&2

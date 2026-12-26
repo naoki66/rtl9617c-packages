@@ -120,7 +120,7 @@ flowchart TB
 
 ## 📦 模块全家桶与核心卖点
 
-所有功能模块均以独立 Git Submodule 维护，点击子仓库链接可查看各模块详细文档、架构图与实机截图：
+所有功能模块均以独立仓库维护，由 `scripts/sync-modules.sh` 按 `scripts/modules.list` 同步各仓库跟踪分支的最新提交（不固定 commit）；点击子仓库链接可查看各模块详细文档、架构图与实机截图：
 
 ### 📡 光接入与系统控制
 | 模块目录 | 独立子仓库 | 核心卖点与说明 | 协议 |
@@ -201,7 +201,15 @@ cd rtl9617c-openwrt
 src-git rtl9617c https://github.com/crysister/rtl9617c-packages.git
 ```
 
-### 3. 更新并安装（自动拉取全部 Submodule）
+### 3. 同步模块并更新安装
+
+先同步全部功能模块到各自跟踪分支的最新提交（无固定 commit）：
+
+```sh
+./scripts/sync-modules.sh
+```
+
+再更新并安装 feeds：
 
 ```sh
 ./scripts/feeds update -a
