@@ -1,0 +1,48 @@
+[submodule "luci-app-rtl9617c-pon"]
+	path = luci-app-rtl9617c-pon
+	url = https://github.com/crysister/luci-app-rtl9617c-pon.git
+	branch = main
+[submodule "luci-app-rtl9617c-qos"]
+	path = luci-app-rtl9617c-qos
+	url = https://github.com/crysister/luci-app-rtl9617c-qos.git
+	branch = main
+[submodule "rtl9617c-pon-control"]
+	path = rtl9617c-pon-control
+	url = https://github.com/naoki66/rtl9617c-pon-control.git
+	branch = main
+[submodule "rtl9617c-pe-offload"]
+	path = rtl9617c-pe-offload
+	url = https://github.com/crysister/rtl9617c-pe-offload.git
+	branch = main
+[submodule "luci-app-rtl9617c-pe"]
+	path = luci-app-rtl9617c-pe
+	url = https://github.com/crysister/luci-app-rtl9617c-pe.git
+	branch = main
+[submodule "luci-app-rtl9617c-qos-v2"]
+	path = luci-app-rtl9617c-qos-v2
+	url = https://github.com/crysister/luci-app-rtl9617c-qos-v2.git
+	branch = main
+[submodule "rtl9617c-wfo"]
+	path = rtl9617c-wfo
+	url = https://github.com/crysister/rtl9617c-wfo.git
+	branch = main
+[submodule "openwrt-fttr"]
+	path = openwrt-fttr
+	url = https://github.com/crysister/openwrt-fttr.git
+	branch = main
+[submodule "luci-app-fttr"]
+	path = luci-app-fttr
+	url = https://github.com/crysister/luci-app-rtl9617c-fttr.git
+	branch = package
+[submodule "rtl9617c-fxs"]
+	path = rtl9617c-fxs
+	url = https://github.com/crysister/rtl9617c-fxs.git
+	branch = main
+[submodule "luci-app-rtl9617c-iptv-v2"]
+	path = luci-app-rtl9617c-iptv-v2
+	url = https://github.com/crysister/luci-app-rtl9617c-iptv-v2.git
+	branch = main
+[submodule "luci-app-rtl9617c-multiwan"]
+	path = luci-app-rtl9617c-multiwan
+	url = https://github.com/crysister/luci-app-rtl9617c-multiwan.git
+	branch = main

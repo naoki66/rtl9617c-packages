@@ -1,0 +1,24 @@
+name: Sync submodules
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: true
+
+      - name: Sync submodule gitlinks to latest tracked branches
+        run: ./scripts/sync-modules.sh --commit
+
+      - name: Push updated gitlinks
+        run: git push

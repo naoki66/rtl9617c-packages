@@ -17,7 +17,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Sync modules to latest tracked branches
+      - name: Sync submodules to latest tracked branches
         run: ./scripts/sync-modules.sh
 
       - name: Install host CI tools (cmake, libjson-c-dev, gettext)
